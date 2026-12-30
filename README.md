@@ -51,6 +51,18 @@ https://你的域名/vitals/push?k=你的钥匙
 
 ---
 
+## 🙏 致谢
+
+03 用到的唤醒桥 **wake-bridge** 是小红书 **@多肉饲养员**（小红书号 49925064711）做的，不是我们写的：
+
+- GitHub：https://github.com/reneyuxi0402/wake-bridge
+- npm：`wake-bridge`
+- 上手指南：https://github.com/reneyuxi0402/wake-bridge/blob/main/docs/quickstart.md
+
+装桥请以老师的官方文档为准，我们这里只写怎么接到 Aru 上。
+
+---
+
 ## 转载 / 改编
 
 欢迎自己改着用。公开分享改过的版本，请注明出处并附上本仓库链接：
